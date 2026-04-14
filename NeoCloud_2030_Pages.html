@@ -1,0 +1,1224 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>NEO CLOUD 2030 — PNG PAGES</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600&family=Bebas+Neue&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#050C14;--bg2:#091522;--bg3:#0D1E30;--panel:#0F2038;
+  --border:rgba(0,210,180,.15);--border2:rgba(0,210,180,.3);
+  --teal:#00D2B4;--teal2:#00FFF0;--orange:#FF7340;--blue:#4DA8FF;
+  --gold:#FFD060;--green:#3DFFA0;--red:#FF4466;--purple:#BF8FFF;
+  --text:#C8DFF0;--muted:#5A7A96;--white:#EEF6FF;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  background:#02080F;
+  font-family:'DM Sans',sans-serif;
+  font-size:14px;
+  line-height:1.6;
+  padding:40px 20px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:48px;
+}
+
+/* ─── PAGE WRAPPER ─── */
+.page{
+  width:1080px;
+  background:var(--bg);
+  position:relative;
+  overflow:hidden;
+  border:1px solid var(--border);
+  border-radius:4px;
+}
+
+/* Grid background per page */
+.page::after{
+  content:'';position:absolute;inset:0;z-index:0;pointer-events:none;
+  background-image:
+    linear-gradient(var(--border) 1px,transparent 1px),
+    linear-gradient(90deg,var(--border) 1px,transparent 1px);
+  background-size:60px 60px;opacity:.35;
+}
+.page::before{
+  content:'';position:absolute;inset:0;z-index:1;pointer-events:none;
+  background:repeating-linear-gradient(0deg,transparent,transparent 2px,rgba(0,0,0,.04) 2px,rgba(0,0,0,.04) 4px);
+}
+.page-inner{position:relative;z-index:2;padding:48px 56px 52px}
+
+/* ─── PAGE LABEL BADGE ─── */
+.page-badge{
+  display:inline-flex;align-items:center;gap:10px;
+  font-family:'Space Mono',monospace;font-size:.6rem;letter-spacing:.25em;
+  color:var(--teal);border:1px solid var(--border2);
+  padding:.3rem .9rem;border-radius:2px;
+  background:rgba(0,210,180,.06);
+  margin-bottom:28px;
+}
+
+/* ─── SECTION LABEL ─── */
+.sec-lbl{
+  font-family:'Space Mono',monospace;font-size:.6rem;
+  letter-spacing:.3em;color:var(--teal);opacity:.65;
+  margin-bottom:.35rem;
+}
+h2{
+  font-family:'Bebas Neue',sans-serif;font-size:2.1rem;
+  letter-spacing:.08em;color:var(--white);margin-bottom:.4rem;
+}
+h3{font-size:.95rem;font-weight:600;color:var(--white);margin-bottom:.6rem}
+
+/* ─── MINI FOOTER ─── */
+.page-footer{
+  display:flex;justify-content:space-between;align-items:center;
+  border-top:1px solid var(--border);
+  padding:14px 56px;
+  font-family:'Space Mono',monospace;font-size:.58rem;
+  color:var(--muted);letter-spacing:.1em;
+  position:relative;z-index:2;
+}
+
+/* ══════════════════════════════════
+   PAGE 1 — COVER + OVERVIEW
+══════════════════════════════════ */
+.cover-hdr{
+  background:linear-gradient(180deg,rgba(0,210,180,.07) 0%,transparent 100%);
+  border-bottom:1px solid var(--border2);
+  padding:52px 56px 36px;
+  position:relative;z-index:2;
+  overflow:hidden;
+}
+.cover-hdr::before{
+  content:'';position:absolute;top:-80px;left:50%;transform:translateX(-50%);
+  width:700px;height:260px;
+  background:radial-gradient(ellipse,rgba(0,210,180,.14) 0%,transparent 70%);
+  pointer-events:none;
+}
+.hdr-tag{
+  font-family:'Space Mono',monospace;font-size:.68rem;letter-spacing:.25em;
+  color:var(--teal);margin-bottom:.75rem;opacity:.8;
+}
+.hdr-tag::before{content:'[ ';}.hdr-tag::after{content:' ]';}
+h1{
+  font-family:'Bebas Neue',sans-serif;
+  font-size:3.8rem;letter-spacing:.06em;
+  color:var(--white);line-height:1;margin-bottom:.45rem;
+}
+h1 span{color:var(--teal);}
+.hdr-sub{font-size:.95rem;color:var(--muted);max-width:580px;}
+.hdr-meta{
+  display:flex;gap:2rem;flex-wrap:wrap;margin-top:1.25rem;
+  font-family:'Space Mono',monospace;font-size:.68rem;color:var(--muted);
+}
+.hdr-meta span{color:var(--teal);margin-right:.25rem;}
+
+/* Stock cards */
+.cards-grid{
+  display:grid;grid-template-columns:1fr 1fr 1fr;
+  gap:14px;margin-top:1.5rem;
+}
+.stock-card{
+  background:var(--bg2);border:1px solid var(--border);
+  border-radius:5px;padding:1.1rem;position:relative;overflow:hidden;
+}
+.stock-card::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:2px;
+}
+.card-teal::before{background:linear-gradient(90deg,transparent,var(--teal),transparent);}
+.card-purple::before{background:linear-gradient(90deg,transparent,var(--purple),transparent);}
+.card-green::before{background:linear-gradient(90deg,transparent,var(--green),transparent);}
+.card-orange::before{background:linear-gradient(90deg,transparent,var(--orange),transparent);}
+.card-gold::before{background:linear-gradient(90deg,transparent,var(--gold),transparent);}
+.card-blue::before{background:linear-gradient(90deg,transparent,var(--blue),transparent);}
+
+.card-header{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:.55rem}
+.card-ticker{font-family:'Bebas Neue',sans-serif;font-size:1.8rem;letter-spacing:.08em;line-height:1;}
+.card-badge{font-family:'Space Mono',monospace;font-size:.55rem;padding:.2rem .5rem;border-radius:2px;border:1px solid;}
+.badge-ai{border-color:rgba(0,210,180,.4);color:var(--teal);background:rgba(0,210,180,.08);}
+.badge-hybrid{border-color:rgba(255,115,64,.4);color:var(--orange);background:rgba(255,115,64,.08);}
+.badge-dc{border-color:rgba(77,168,255,.4);color:var(--blue);background:rgba(77,168,255,.08);}
+.card-company{font-size:.75rem;color:var(--muted);margin-bottom:.6rem}
+.card-price-row{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:.35rem}
+.card-price{font-family:'Space Mono',monospace;font-size:1.2rem;font-weight:700;color:var(--white)}
+.card-upside12{font-family:'Space Mono',monospace;font-size:.7rem;font-weight:700;padding:.18rem .5rem;border-radius:2px;}
+.up-hot{background:rgba(61,255,160,.12);color:var(--green);border:1px solid rgba(61,255,160,.3);}
+.up-ok{background:rgba(77,168,255,.1);color:var(--blue);border:1px solid rgba(77,168,255,.25);}
+.up-low{background:rgba(90,122,150,.1);color:var(--muted);border:1px solid rgba(90,122,150,.2);}
+.card-row{display:flex;justify-content:space-between;font-size:.74rem;padding:.2rem 0;border-bottom:1px solid rgba(255,255,255,.04)}
+.card-row:last-child{border-bottom:none}
+.card-lbl{color:var(--muted)}
+.card-val{font-family:'Space Mono',monospace;font-size:.72rem;}
+.val-green{color:var(--green)}.val-orange{color:var(--orange)}.val-blue{color:var(--blue)}
+.val-red{color:var(--red)}.val-gold{color:var(--gold)}.val-purple{color:var(--purple)}
+.card-thesis{font-size:.73rem;color:var(--text);background:rgba(0,210,180,.04);border-left:2px solid var(--teal);padding:.45rem .65rem;margin-top:.65rem;border-radius:0 3px 3px 0;line-height:1.45;}
+
+/* ══════════════════════════════════
+   PAGE 2 — BACKLOG
+══════════════════════════════════ */
+.bl-item{
+  display:grid;grid-template-columns:72px 1fr 130px;
+  gap:.9rem;align-items:center;
+  padding:.7rem 0;border-bottom:1px solid rgba(255,255,255,.04);
+}
+.bl-ticker{font-family:'Bebas Neue',sans-serif;font-size:1.2rem;letter-spacing:.06em;}
+.bl-label{font-size:.73rem;color:var(--muted);margin-bottom:.25rem}
+.bl-track{background:rgba(255,255,255,.05);border-radius:2px;height:20px;overflow:hidden;}
+.bl-fill{height:100%;border-radius:2px;display:flex;align-items:center;padding-left:.5rem;
+  font-family:'Space Mono',monospace;font-size:.6rem;font-weight:700;color:rgba(0,0,0,.8);}
+.bl-right{text-align:right}
+.bl-amount{font-family:'Space Mono',monospace;font-size:.95rem;font-weight:700;}
+.bl-note{font-size:.68rem;color:var(--muted);margin-top:.15rem}
+.bl-stars{color:var(--gold);font-size:.75rem;letter-spacing:.1em}
+
+/* Ratio table */
+.ratio-table{width:100%;border-collapse:collapse;margin-top:1.25rem;}
+.ratio-table th{font-family:'Space Mono',monospace;font-size:.6rem;letter-spacing:.1em;color:var(--muted);padding:.65rem .9rem;border-bottom:1px solid var(--border);text-align:left;}
+.ratio-table td{padding:.7rem .9rem;border-bottom:1px solid rgba(255,255,255,.04);font-size:.82rem;}
+.ratio-table .tk{font-family:'Bebas Neue',sans-serif;font-size:1.15rem;letter-spacing:.06em;}
+.ratio-big{color:var(--green);font-family:'Space Mono',monospace;font-size:.95rem;font-weight:700;}
+.ratio-mid{color:var(--blue);font-family:'Space Mono',monospace;font-size:.95rem;font-weight:700;}
+.ratio-low{color:var(--orange);font-family:'Space Mono',monospace;font-size:.95rem;font-weight:700;}
+.ratio-zero{color:var(--red);font-family:'Space Mono',monospace;font-size:.95rem;font-weight:700;}
+
+/* ══════════════════════════════════
+   PAGE 3 — SCENARIOS
+══════════════════════════════════ */
+.scenario-table{width:100%;border-collapse:collapse;margin-top:1.25rem;}
+.scenario-table th{font-family:'Space Mono',monospace;font-size:.6rem;letter-spacing:.1em;color:var(--muted);padding:.7rem 1rem;border-bottom:1px solid var(--border);text-align:left;}
+.scenario-table td{padding:.8rem 1rem;border-bottom:1px solid rgba(255,255,255,.04);font-size:.85rem;}
+.scenario-table .tk{font-family:'Bebas Neue',sans-serif;font-size:1.2rem;letter-spacing:.06em;}
+.bear{color:var(--red);font-family:'Space Mono',monospace;font-size:.82rem;}
+.base{color:var(--blue);font-family:'Space Mono',monospace;font-size:.82rem;}
+.bull{color:var(--green);font-family:'Space Mono',monospace;font-size:.82rem;font-weight:700;}
+.rev-est{color:var(--gold);font-family:'Space Mono',monospace;font-size:.78rem;}
+
+/* Scenario visual bars */
+.scen-visual{margin-top:2rem;}
+.sv-row{display:grid;grid-template-columns:60px 1fr;gap:1.5rem;align-items:center;margin-bottom:1rem;}
+.sv-tk{font-family:'Bebas Neue',sans-serif;font-size:1.1rem;letter-spacing:.06em;}
+.sv-bars{display:flex;gap:6px;align-items:flex-end;height:36px;}
+.sv-bar{border-radius:3px 3px 0 0;display:flex;align-items:flex-end;justify-content:center;padding-bottom:3px;
+  font-family:'Space Mono',monospace;font-size:.58rem;font-weight:700;color:rgba(0,0,0,.7);}
+
+/* ══════════════════════════════════
+   PAGE 4 — POWER ROADMAP
+══════════════════════════════════ */
+.power-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1.5rem;}
+.pw-item{background:var(--bg2);border:1px solid var(--border);border-radius:4px;padding:.9rem 1.1rem;}
+.pw-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:.7rem;}
+.pw-ticker{font-family:'Bebas Neue',sans-serif;font-size:1.1rem;letter-spacing:.06em;}
+.pw-target{font-family:'Space Mono',monospace;font-size:.62rem;color:var(--muted);}
+.pw-row{display:grid;grid-template-columns:88px 1fr 76px;gap:.65rem;align-items:center;font-size:.73rem;margin-bottom:.35rem;}
+.pw-lbl{color:var(--muted);font-family:'Space Mono',monospace;font-size:.62rem;}
+.pw-val{font-family:'Space Mono',monospace;font-size:.68rem;text-align:right;}
+.pw-track{background:rgba(255,255,255,.06);border-radius:2px;height:13px;overflow:hidden;}
+.pw-fill{height:100%;border-radius:2px;}
+
+/* ══════════════════════════════════
+   PAGE 5+6 — DEEP DIVE
+══════════════════════════════════ */
+.detail-card{background:var(--bg2);border:1px solid var(--border);border-radius:5px;overflow:hidden;margin-bottom:1.25rem;}
+.detail-head{padding:.9rem 1.25rem;display:flex;justify-content:space-between;align-items:center;}
+.d-ticker{font-family:'Bebas Neue',sans-serif;font-size:1.5rem;letter-spacing:.08em;line-height:1;}
+.d-name{font-size:.72rem;color:var(--muted);margin-top:.1rem;}
+.d-price{font-family:'Space Mono',monospace;font-size:.9rem;color:var(--white);}
+.d-upside{font-family:'Space Mono',monospace;font-size:.68rem;padding:.18rem .5rem;border-radius:2px;margin-top:.2rem;display:inline-block;}
+.detail-body{padding:1rem 1.25rem;}
+.d-thesis{font-size:.8rem;color:var(--text);border-left:2px solid var(--teal);padding:.45rem .8rem;margin-bottom:.85rem;background:rgba(0,210,180,.04);border-radius:0 3px 3px 0;}
+.pros-cons{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:.85rem;}
+.pc-block{padding:.75rem;}
+.pc-block h4{font-family:'Space Mono',monospace;font-size:.62rem;letter-spacing:.1em;margin-bottom:.5rem;}
+.pc-block.pros{background:rgba(61,255,160,.04);border:1px solid rgba(61,255,160,.12);border-radius:3px;}
+.pc-block.cons{background:rgba(255,68,102,.04);border:1px solid rgba(255,68,102,.12);border-radius:3px;}
+.pc-item{display:flex;gap:.5rem;font-size:.74rem;color:var(--text);margin-bottom:.3rem;}
+.pc-icon{font-family:'Space Mono',monospace;font-size:.7rem;flex-shrink:0;}
+.d-scenarios{display:grid;grid-template-columns:1fr 1fr 1fr;gap:.7rem;margin-bottom:.75rem;}
+.sc-box{border-radius:3px;padding:.65rem;text-align:center;}
+.sc-bear{background:rgba(255,68,102,.08);border:1px solid rgba(255,68,102,.2);}
+.sc-base{background:rgba(77,168,255,.08);border:1px solid rgba(77,168,255,.2);}
+.sc-bull{background:rgba(61,255,160,.08);border:1px solid rgba(61,255,160,.2);}
+.sc-lbl{font-family:'Space Mono',monospace;font-size:.58rem;color:var(--muted);letter-spacing:.1em;}
+.sc-price{font-family:'Space Mono',monospace;font-size:1.3rem;font-weight:700;margin:.15rem 0;}
+.sc-pct{font-size:.72rem;}
+.sc-bear .sc-price,.sc-bear .sc-pct{color:var(--red);}
+.sc-base .sc-price,.sc-base .sc-pct{color:var(--blue);}
+.sc-bull .sc-price,.sc-bull .sc-pct{color:var(--green);}
+.d-rev{display:flex;gap:1.5rem;flex-wrap:wrap;font-size:.74rem;color:var(--muted);}
+.d-rev strong{color:var(--white);}
+
+/* ══════════════════════════════════
+   PAGE 7 — SCORECARD
+══════════════════════════════════ */
+.score-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1rem;margin-top:1.5rem;}
+.score-card{background:var(--bg2);border:1px solid var(--border);border-radius:5px;padding:1.1rem;}
+.sc-header{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:.9rem;}
+.sc-ticker{font-family:'Bebas Neue',sans-serif;font-size:1.7rem;letter-spacing:.08em;line-height:1;}
+.sc-total{text-align:right;}
+.sc-num{font-family:'Bebas Neue',sans-serif;font-size:2.2rem;line-height:1;}
+.sc-denom{font-family:'Space Mono',monospace;font-size:.58rem;color:var(--muted);}
+.dim-row{margin-bottom:.5rem;}
+.dim-top{display:flex;justify-content:space-between;font-size:.72rem;margin-bottom:.25rem;}
+.dim-lbl{color:var(--text);}
+.dim-score{font-family:'Space Mono',monospace;font-size:.7rem;}
+.dim-track{background:rgba(255,255,255,.06);border-radius:2px;height:10px;overflow:hidden;}
+.dim-fill{height:100%;border-radius:2px;}
+.sc-verdict{font-size:.72rem;color:var(--muted);border-top:1px solid var(--border);padding-top:.65rem;margin-top:.65rem;line-height:1.45;}
+
+/* ══════════════════════════════════
+   PAGE 8 — TIMELINE
+══════════════════════════════════ */
+.tl-wrap{margin-top:1.5rem;overflow:hidden;}
+.tl-years{display:grid;grid-template-columns:72px 1fr 1fr 1fr 1fr;gap:0;margin-bottom:.4rem;}
+.tl-yr{font-family:'Bebas Neue',sans-serif;font-size:1rem;letter-spacing:.08em;color:var(--teal);text-align:center;padding:.4rem .3rem;border-bottom:2px solid var(--teal2);}
+.tl-yr-empty{border-bottom:2px solid var(--border);}
+.tl-row{display:grid;grid-template-columns:72px 1fr 1fr 1fr 1fr;gap:0;border-bottom:1px solid rgba(255,255,255,.04);}
+.tl-tk{font-family:'Bebas Neue',sans-serif;font-size:1rem;letter-spacing:.06em;padding:.7rem .3rem;display:flex;align-items:center;}
+.tl-cell{font-size:.7rem;color:var(--text);padding:.7rem .55rem;border-left:1px solid rgba(255,255,255,.05);line-height:1.45;}
+.tl-cell.hi{background:rgba(0,210,180,.04);border-left-color:rgba(0,210,180,.2);}
+
+/* Warning box */
+.warning-box{
+  background:rgba(255,208,96,.04);border:1px solid rgba(255,208,96,.25);
+  border-radius:4px;padding:1rem 1.25rem;margin-top:1.5rem;
+  font-size:.78rem;color:var(--muted);line-height:1.55;
+}
+.warning-box strong{color:var(--gold);}
+
+/* ─── DIVIDER ─── */
+.divider{height:1px;background:var(--border);margin:1.5rem 0;}
+
+/* Page number corner */
+.pg-num{
+  position:absolute;top:16px;right:20px;z-index:10;
+  font-family:'Space Mono',monospace;font-size:.58rem;
+  color:var(--muted);letter-spacing:.12em;
+}
+</style>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════════════
+     PAGE 1 — COVER + STOCK OVERVIEW
+══════════════════════════════════════════════════ -->
+<div class="page" id="p1">
+  <span class="pg-num">PAGE 01 / 08</span>
+  <div class="cover-hdr">
+    <div class="hdr-tag">NEO CLOUD SECTOR — INVESTMENT ANALYSIS</div>
+    <h1>LONG-TERM OUTLOOK <span>2030</span></h1>
+    <p class="hdr-sub">วิเคราะห์ราคาเป้าหมายระยะยาว · Upside Scenarios · งานในมือที่ลูกค้าจองไว้</p>
+    <div class="hdr-meta">
+      <div><span>DATE</span>12 APR 2026</div>
+      <div><span>STOCKS</span>CRWV · NBIS · APLD · IREN · CIFR · CLSK</div>
+      <div><span>EXCHANGE</span>NASDAQ</div>
+      <div><span>STATUS</span>NOT INVESTMENT ADVICE</div>
+    </div>
+  </div>
+  <div class="page-inner" style="padding-top:32px">
+    <div class="sec-lbl">SECTION 01</div>
+    <h2>STOCK OVERVIEW</h2>
+    <p style="color:var(--muted);font-size:.82rem;margin-bottom:4px">ราคาปัจจุบัน · market cap · backlog · เป้าหมายนักวิเคราะห์ ณ วันที่ 12 เมษายน 2026</p>
+    <div class="cards-grid">
+
+      <div class="stock-card card-teal">
+        <div class="card-header">
+          <div class="card-ticker" style="color:var(--teal)">CRWV</div>
+          <div class="card-badge badge-ai">PURE AI CLOUD</div>
+        </div>
+        <div class="card-company">CoreWeave, Inc.</div>
+        <div class="card-price-row">
+          <div class="card-price">$102.00</div>
+          <div class="card-upside12 up-ok">12M +19%</div>
+        </div>
+        <div class="card-row"><span class="card-lbl">Market Cap</span><span class="card-val val-blue">$53.6B</span></div>
+        <div class="card-row"><span class="card-lbl">Backlog</span><span class="card-val val-green">$66.8B ★★★★★</span></div>
+        <div class="card-row"><span class="card-lbl">Revenue TTM</span><span class="card-val">$5.13B (+168% YoY)</span></div>
+        <div class="card-row"><span class="card-lbl">Target 12M</span><span class="card-val val-gold">$121.65 avg</span></div>
+        <div class="card-row"><span class="card-lbl">Target 2030 Base</span><span class="card-val val-blue">$230</span></div>
+        <div class="card-row"><span class="card-lbl">Power 2030</span><span class="card-val">5 GW target</span></div>
+        <div class="card-thesis">ผู้นำตลาด GPU cloud สำหรับ AI โดยเฉพาะ backlog $66.8B ใหญ่ที่สุดในกลุ่ม deal Meta $21B + Anthropic + NVIDIA strategic</div>
+      </div>
+
+      <div class="stock-card card-purple">
+        <div class="card-header">
+          <div class="card-ticker" style="color:var(--purple)">NBIS</div>
+          <div class="card-badge badge-ai">PURE AI CLOUD</div>
+        </div>
+        <div class="card-company">Nebius Group N.V.</div>
+        <div class="card-price-row">
+          <div class="card-price">$145.00</div>
+          <div class="card-upside12 up-low">12M +12%</div>
+        </div>
+        <div class="card-row"><span class="card-lbl">Market Cap</span><span class="card-val val-blue">$36.5B</span></div>
+        <div class="card-row"><span class="card-lbl">Contracts</span><span class="card-val val-green">$46B+ ★★★★★</span></div>
+        <div class="card-row"><span class="card-lbl">Rev Growth 2026E</span><span class="card-val val-green">+547% YoY (Q4)</span></div>
+        <div class="card-row"><span class="card-lbl">Target 12M</span><span class="card-val val-gold">$163–$200</span></div>
+        <div class="card-row"><span class="card-lbl">Target 2030 Base</span><span class="card-val val-blue">$290</span></div>
+        <div class="card-row"><span class="card-lbl">NVIDIA Invest</span><span class="card-val val-green">$2B โดยตรง</span></div>
+        <div class="card-thesis">อดีต Yandex pivot สู่ AI infra +400% ใน 1 ปี Meta $27B + Microsoft $17-19B NVIDIA ลงทุน $2B</div>
+      </div>
+
+      <div class="stock-card card-green">
+        <div class="card-header">
+          <div class="card-ticker" style="color:var(--green)">APLD</div>
+          <div class="card-badge badge-dc">HPC DATA CENTER</div>
+        </div>
+        <div class="card-company">Applied Digital Corp.</div>
+        <div class="card-price-row">
+          <div class="card-price">$26.00</div>
+          <div class="card-upside12 up-ok">12M +43%</div>
+        </div>
+        <div class="card-row"><span class="card-lbl">Market Cap</span><span class="card-val val-blue">$7.5B</span></div>
+        <div class="card-row"><span class="card-lbl">Backlog</span><span class="card-val val-green">~$16B 15yr ★★★★</span></div>
+        <div class="card-row"><span class="card-lbl">Backlog/MktCap</span><span class="card-val val-green">2.1x (สูงสุด!)</span></div>
+        <div class="card-row"><span class="card-lbl">Target 12M</span><span class="card-val val-gold">$37.25–$53</span></div>
+        <div class="card-row"><span class="card-lbl">Target 2030 Base</span><span class="card-val val-blue">$75</span></div>
+        <div class="card-row"><span class="card-lbl">BTC Exposure</span><span class="card-val val-green">ศูนย์ — ปลอดภัย</span></div>
+        <div class="card-thesis">backlog $16B / mktcap $7.5B = ratio 2.1x สูงสุดกลุ่ม สัญญา 15 ปี ไม่มี BTC risk</div>
+      </div>
+
+      <div class="stock-card card-orange">
+        <div class="card-header">
+          <div class="card-ticker" style="color:var(--orange)">IREN</div>
+          <div class="card-badge badge-hybrid">BTC→AI PIVOT</div>
+        </div>
+        <div class="card-company">Iris Energy Limited</div>
+        <div class="card-price-row">
+          <div class="card-price">$35.00</div>
+          <div class="card-upside12 up-hot">12M +105%</div>
+        </div>
+        <div class="card-row"><span class="card-lbl">Market Cap</span><span class="card-val val-blue">$11.5B</span></div>
+        <div class="card-row"><span class="card-lbl">MS Contract</span><span class="card-val val-orange">$9.7B 5yr ★★★★</span></div>
+        <div class="card-row"><span class="card-lbl">GPU Financing</span><span class="card-val val-green">$3.6B &lt;6%</span></div>
+        <div class="card-row"><span class="card-lbl">Target 12M</span><span class="card-val val-gold">$71.69–$80</span></div>
+        <div class="card-row"><span class="card-lbl">Target 2030 Base</span><span class="card-val val-blue">$120</span></div>
+        <div class="card-row"><span class="card-lbl">52-week Range</span><span class="card-val">$5.13 – $76.87</span></div>
+        <div class="card-thesis">Microsoft $9.7B EBITDA margin 85% + GPU financing &lt;6% ถูกที่สุดในกลุ่มคุณภาพ upside 12M สูงสุด +105%</div>
+      </div>
+
+      <div class="stock-card card-gold">
+        <div class="card-header">
+          <div class="card-ticker" style="color:var(--gold)">CIFR</div>
+          <div class="card-badge badge-hybrid">BTC→HPC PIVOT</div>
+        </div>
+        <div class="card-company">Cipher Digital Inc.</div>
+        <div class="card-price-row">
+          <div class="card-price">$15.30</div>
+          <div class="card-upside12 up-ok">12M +53%</div>
+        </div>
+        <div class="card-row"><span class="card-lbl">Market Cap</span><span class="card-val val-blue">$5.8B</span></div>
+        <div class="card-row"><span class="card-lbl">AI Contracts</span><span class="card-val val-orange">~$9.3B ★★★</span></div>
+        <div class="card-row"><span class="card-lbl">NOI/yr (10yr avg)</span><span class="card-val val-gold">$669M/yr</span></div>
+        <div class="card-row"><span class="card-lbl">Target 12M</span><span class="card-val val-gold">$23.45–$26.50</span></div>
+        <div class="card-row"><span class="card-lbl">Target 2030 Base</span><span class="card-val val-blue">$45</span></div>
+        <div class="card-row"><span class="card-lbl">Colchis 1GW</span><span class="card-val val-orange">West Texas 2028</span></div>
+        <div class="card-thesis">เปลี่ยนชื่อ Cipher Mining→Digital Feb 2026 Fluidstack/Google + AWS ~$9.3B Colchis 1GW key catalyst 2028</div>
+      </div>
+
+      <div class="stock-card card-blue">
+        <div class="card-header">
+          <div class="card-ticker" style="color:var(--blue)">CLSK</div>
+          <div class="card-badge badge-hybrid">BTC→AI (EARLY)</div>
+        </div>
+        <div class="card-company">CleanSpark, Inc.</div>
+        <div class="card-price-row">
+          <div class="card-price">$10.00</div>
+          <div class="card-upside12 up-hot">12M +94%</div>
+        </div>
+        <div class="card-row"><span class="card-lbl">Market Cap</span><span class="card-val val-blue">$2.6B</span></div>
+        <div class="card-row"><span class="card-lbl">AI Contract</span><span class="card-val val-red">ยังไม่มี ★★</span></div>
+        <div class="card-row"><span class="card-lbl">Power Portfolio</span><span class="card-val val-orange">1.3 GW (ส่วนใหญ่ BTC)</span></div>
+        <div class="card-row"><span class="card-lbl">Target 12M</span><span class="card-val val-gold">$19.44–$20.37</span></div>
+        <div class="card-row"><span class="card-lbl">Target 2030 Base</span><span class="card-val val-blue">$30</span></div>
+        <div class="card-row"><span class="card-lbl">Valuation</span><span class="card-val val-green">P/E 10x discount 63%</span></div>
+        <div class="card-thesis">ถูกที่สุดในกลุ่ม P/E 10x Texas 447 acres + 890MW ใหม่ แต่ยังไม่มี AI contract — ความเสี่ยงสูงสุด</div>
+      </div>
+
+    </div>
+  </div>
+  <div class="page-footer">
+    <span>NEO CLOUD 2030 ANALYSIS</span>
+    <span>12 APR 2026 · NASDAQ · NOT INVESTMENT ADVICE</span>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════
+     PAGE 2 — BACKLOG
+══════════════════════════════════════════════════ -->
+<div class="page" id="p2">
+  <span class="pg-num">PAGE 02 / 08</span>
+  <div class="page-inner">
+    <div class="page-badge">◈ NEO CLOUD 2030</div>
+    <div class="sec-lbl">SECTION 02</div>
+    <h2>งานในมือ — BACKLOG &amp; CONTRACTED REVENUE</h2>
+    <p style="color:var(--muted);font-size:.82rem;margin-bottom:1.25rem">สัญญาที่ signed แล้วและจะรับรู้รายได้ในอนาคต · ตัวชี้วัดสำคัญที่สุดของความมั่นคงระยะยาว</p>
+
+    <div class="bl-item">
+      <div class="bl-ticker" style="color:var(--teal)">CRWV</div>
+      <div>
+        <div class="bl-label">Meta · Anthropic · Microsoft · hyperscalers — multi-year</div>
+        <div class="bl-track"><div class="bl-fill" style="width:100%;background:linear-gradient(90deg,#00D2B4,#00FFF0)">$66.8B</div></div>
+      </div>
+      <div class="bl-right"><div class="bl-amount val-green">$66.8B</div><div class="bl-note">Confirmed backlog</div><div class="bl-stars">★★★★★</div></div>
+    </div>
+    <div class="bl-item">
+      <div class="bl-ticker" style="color:var(--purple)">NBIS</div>
+      <div>
+        <div class="bl-label">Meta $27B (5yr) + Microsoft $17–19B — total ~$46B</div>
+        <div class="bl-track"><div class="bl-fill" style="width:68.9%;background:linear-gradient(90deg,#BF8FFF,#CF9FFF)">$46B+</div></div>
+      </div>
+      <div class="bl-right"><div class="bl-amount val-purple">$46B+</div><div class="bl-note">Meta + MS committed</div><div class="bl-stars">★★★★★</div></div>
+    </div>
+    <div class="bl-item">
+      <div class="bl-ticker" style="color:var(--green)">APLD</div>
+      <div>
+        <div class="bl-label">CoreWeave $11B (15yr) + US Hyperscaler $5B (15yr)</div>
+        <div class="bl-track"><div class="bl-fill" style="width:23.9%;background:linear-gradient(90deg,#3DFFA0,#00D2B4)">$16B</div></div>
+      </div>
+      <div class="bl-right"><div class="bl-amount val-green">~$16B</div><div class="bl-note">15-year leases</div><div class="bl-stars" style="color:var(--green)">★★★★</div></div>
+    </div>
+    <div class="bl-item">
+      <div class="bl-ticker" style="color:var(--orange)">IREN</div>
+      <div>
+        <div class="bl-label">Microsoft GPU Cloud 5yr — EBITDA margin 85%</div>
+        <div class="bl-track"><div class="bl-fill" style="width:14.5%;background:linear-gradient(90deg,#FF7340,#FFD060)">$9.7B</div></div>
+      </div>
+      <div class="bl-right"><div class="bl-amount val-orange">$9.7B</div><div class="bl-note">Microsoft 5yr</div><div class="bl-stars" style="color:var(--blue)">★★★★</div></div>
+    </div>
+    <div class="bl-item">
+      <div class="bl-ticker" style="color:var(--gold)">CIFR</div>
+      <div>
+        <div class="bl-label">Fluidstack/Google 10yr + AWS 15yr 300MW = ~$9.3B · NOI avg $669M/yr</div>
+        <div class="bl-track"><div class="bl-fill" style="width:13.9%;background:linear-gradient(90deg,#FFD060,#FF7340)">$9.3B</div></div>
+      </div>
+      <div class="bl-right"><div class="bl-amount val-gold">~$9.3B</div><div class="bl-note">Google + AWS signed</div><div class="bl-stars" style="color:var(--orange)">★★★</div></div>
+    </div>
+    <div class="bl-item">
+      <div class="bl-ticker" style="color:var(--muted)">CLSK</div>
+      <div>
+        <div class="bl-label">ยังไม่มี AI hyperscaler contract — กำลัง develop Texas &amp; Georgia sites</div>
+        <div class="bl-track"><div class="bl-fill" style="width:2%;background:#334155">—</div></div>
+      </div>
+      <div class="bl-right"><div class="bl-amount val-red">ยังไม่มี</div><div class="bl-note">BTC mining หลัก</div><div class="bl-stars" style="color:var(--red)">★★</div></div>
+    </div>
+
+    <div class="divider"></div>
+    <h3>Backlog-to-Market-Cap Ratio — ยิ่งสูง = ยิ่ง Undervalued</h3>
+    <table class="ratio-table">
+      <thead>
+        <tr><th>TICKER</th><th>BACKLOG</th><th>MARKET CAP</th><th>RATIO</th><th>ลูกค้าหลัก</th><th>ระยะสัญญา</th></tr>
+      </thead>
+      <tbody>
+        <tr><td class="tk" style="color:var(--green)">APLD</td><td class="val-green" style="font-family:'Space Mono',monospace">$16B</td><td style="font-family:'Space Mono',monospace">$7.5B</td><td><span class="ratio-big">2.13×</span></td><td>CoreWeave $11B, US Hyperscaler $5B</td><td style="color:var(--green)">15 ปี</td></tr>
+        <tr><td class="tk" style="color:var(--gold)">CIFR</td><td class="val-gold" style="font-family:'Space Mono',monospace">$9.3B</td><td style="font-family:'Space Mono',monospace">$5.8B</td><td><span class="ratio-big">1.60×</span></td><td>Fluidstack/Google, AWS</td><td style="color:var(--orange)">10–15 ปี</td></tr>
+        <tr><td class="tk" style="color:var(--purple)">NBIS</td><td class="val-purple" style="font-family:'Space Mono',monospace">$46B</td><td style="font-family:'Space Mono',monospace">$36.5B</td><td><span class="ratio-mid">1.26×</span></td><td>Meta $27B, Microsoft $17-19B</td><td style="color:var(--blue)">5–7 ปี</td></tr>
+        <tr><td class="tk" style="color:var(--teal)">CRWV</td><td class="val-green" style="font-family:'Space Mono',monospace">$66.8B</td><td style="font-family:'Space Mono',monospace">$53.6B</td><td><span class="ratio-mid">1.25×</span></td><td>Meta $21B, Anthropic, Microsoft</td><td style="color:var(--blue)">Multi-year</td></tr>
+        <tr><td class="tk" style="color:var(--orange)">IREN</td><td class="val-orange" style="font-family:'Space Mono',monospace">$9.7B</td><td style="font-family:'Space Mono',monospace">$11.5B</td><td><span class="ratio-low">0.84×</span></td><td>Microsoft GPU Cloud</td><td style="color:var(--orange)">5 ปี</td></tr>
+        <tr><td class="tk" style="color:var(--muted)">CLSK</td><td class="val-red" style="font-family:'Space Mono',monospace">—</td><td style="font-family:'Space Mono',monospace">$2.6B</td><td><span class="ratio-zero">0×</span></td><td>ยังไม่มี AI contract</td><td style="color:var(--red)">—</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="page-footer">
+    <span>NEO CLOUD 2030 ANALYSIS</span>
+    <span>12 APR 2026 · NASDAQ · NOT INVESTMENT ADVICE</span>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════
+     PAGE 3 — SCENARIOS 2030
+══════════════════════════════════════════════════ -->
+<div class="page" id="p3">
+  <span class="pg-num">PAGE 03 / 08</span>
+  <div class="page-inner">
+    <div class="page-badge">◈ NEO CLOUD 2030</div>
+    <div class="sec-lbl">SECTION 03</div>
+    <h2>PRICE SCENARIOS — 2030</h2>
+    <p style="color:var(--muted);font-size:.82rem;margin-bottom:.5rem">Bull / Base / Bear scenarios อิงจาก revenue multiple ที่เหมาะสม — ไม่ใช่การรับประกัน</p>
+
+    <table class="scenario-table">
+      <thead>
+        <tr>
+          <th>TICKER</th>
+          <th>ราคาปัจจุบัน</th>
+          <th>🐻 BEAR 2030</th>
+          <th>📊 BASE 2030</th>
+          <th>🐂 BULL 2030</th>
+          <th>Revenue 2030E</th>
+          <th>Bull Upside</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><div class="tk" style="color:var(--teal)">CRWV</div><div style="font-size:.67rem;color:var(--muted)">CoreWeave</div></td>
+          <td style="font-family:'Space Mono',monospace">$102</td>
+          <td><div class="bear">$80</div><div style="font-size:.67rem;color:var(--red)">–22%</div></td>
+          <td><div class="base">$230</div><div style="font-size:.67rem;color:var(--blue)">+125%</div></td>
+          <td><div class="bull">$363</div><div style="font-size:.67rem;color:var(--green)">+256%</div></td>
+          <td class="rev-est">~$50B</td>
+          <td style="font-family:'Space Mono',monospace;color:var(--green);font-weight:700">+256%</td>
+        </tr>
+        <tr>
+          <td><div class="tk" style="color:var(--purple)">NBIS</div><div style="font-size:.67rem;color:var(--muted)">Nebius</div></td>
+          <td style="font-family:'Space Mono',monospace">$145</td>
+          <td><div class="bear">$60</div><div style="font-size:.67rem;color:var(--red)">–59%</div></td>
+          <td><div class="base">$290</div><div style="font-size:.67rem;color:var(--blue)">+100%</div></td>
+          <td><div class="bull">$500</div><div style="font-size:.67rem;color:var(--green)">+245%</div></td>
+          <td class="rev-est">~$25B</td>
+          <td style="font-family:'Space Mono',monospace;color:var(--green);font-weight:700">+245%</td>
+        </tr>
+        <tr>
+          <td><div class="tk" style="color:var(--green)">APLD</div><div style="font-size:.67rem;color:var(--muted)">Applied Digital</div></td>
+          <td style="font-family:'Space Mono',monospace">$26</td>
+          <td><div class="bear">$18</div><div style="font-size:.67rem;color:var(--red)">–31%</div></td>
+          <td><div class="base">$75</div><div style="font-size:.67rem;color:var(--blue)">+188%</div></td>
+          <td><div class="bull">$120</div><div style="font-size:.67rem;color:var(--green)">+362%</div></td>
+          <td class="rev-est">~$3.5B</td>
+          <td style="font-family:'Space Mono',monospace;color:var(--green);font-weight:700">+362%</td>
+        </tr>
+        <tr>
+          <td><div class="tk" style="color:var(--orange)">IREN</div><div style="font-size:.67rem;color:var(--muted)">Iris Energy</div></td>
+          <td style="font-family:'Space Mono',monospace">$35</td>
+          <td><div class="bear">$25</div><div style="font-size:.67rem;color:var(--red)">–29%</div></td>
+          <td><div class="base">$120</div><div style="font-size:.67rem;color:var(--blue)">+243%</div></td>
+          <td><div class="bull">$200</div><div style="font-size:.67rem;color:var(--green)">+471%</div></td>
+          <td class="rev-est">~$6B</td>
+          <td style="font-family:'Space Mono',monospace;color:var(--green);font-weight:700">+471%</td>
+        </tr>
+        <tr>
+          <td><div class="tk" style="color:var(--gold)">CIFR</div><div style="font-size:.67rem;color:var(--muted)">Cipher Digital</div></td>
+          <td style="font-family:'Space Mono',monospace">$15.30</td>
+          <td><div class="bear">$8</div><div style="font-size:.67rem;color:var(--red)">–48%</div></td>
+          <td><div class="base">$45</div><div style="font-size:.67rem;color:var(--blue)">+194%</div></td>
+          <td><div class="bull">$80</div><div style="font-size:.67rem;color:var(--green)">+423%</div></td>
+          <td class="rev-est">~$4B</td>
+          <td style="font-family:'Space Mono',monospace;color:var(--green);font-weight:700">+423%</td>
+        </tr>
+        <tr>
+          <td><div class="tk" style="color:var(--blue)">CLSK</div><div style="font-size:.67rem;color:var(--muted)">CleanSpark</div></td>
+          <td style="font-family:'Space Mono',monospace">$10</td>
+          <td><div class="bear">$6</div><div style="font-size:.67rem;color:var(--red)">–40%</div></td>
+          <td><div class="base">$30</div><div style="font-size:.67rem;color:var(--blue)">+200%</div></td>
+          <td><div class="bull">$55</div><div style="font-size:.67rem;color:var(--green)">+450%</div></td>
+          <td class="rev-est">~$2B</td>
+          <td style="font-family:'Space Mono',monospace;color:var(--green);font-weight:700">+450%</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p style="font-size:.72rem;color:var(--muted);margin-top:.75rem">* Bear = AI spending ชะลอ / execution ล่าช้า &nbsp;|&nbsp; Base = execution ปกติตามแผน &nbsp;|&nbsp; Bull = execution เกินเป้า ตลาด AI boom ต่อเนื่อง</p>
+
+    <!-- Visual bars -->
+    <div class="divider"></div>
+    <h3 style="margin-bottom:1rem">Bull Upside Visualization — เปรียบเทียบ % upside ถึง 2030</h3>
+    <div style="display:grid;gap:10px">
+      <!-- IREN +471% -->
+      <div style="display:grid;grid-template-columns:56px 1fr 72px;gap:10px;align-items:center">
+        <span style="font-family:'Bebas Neue',sans-serif;font-size:1rem;color:var(--orange)">IREN</span>
+        <div style="background:rgba(255,255,255,.05);border-radius:3px;height:28px;overflow:hidden"><div style="width:100%;height:100%;background:linear-gradient(90deg,var(--orange),#FFD060);border-radius:3px;display:flex;align-items:center;padding-left:10px;font-family:'Space Mono',monospace;font-size:.65rem;font-weight:700;color:rgba(0,0,0,.8)">+471% BULL</div></div>
+        <span style="font-family:'Space Mono',monospace;font-size:.75rem;color:var(--orange);text-align:right">$200</span>
+      </div>
+      <!-- CLSK +450% -->
+      <div style="display:grid;grid-template-columns:56px 1fr 72px;gap:10px;align-items:center">
+        <span style="font-family:'Bebas Neue',sans-serif;font-size:1rem;color:var(--blue)">CLSK</span>
+        <div style="background:rgba(255,255,255,.05);border-radius:3px;height:28px;overflow:hidden"><div style="width:95.5%;height:100%;background:linear-gradient(90deg,var(--blue),#00D2B4);border-radius:3px;display:flex;align-items:center;padding-left:10px;font-family:'Space Mono',monospace;font-size:.65rem;font-weight:700;color:rgba(0,0,0,.8)">+450% BULL</div></div>
+        <span style="font-family:'Space Mono',monospace;font-size:.75rem;color:var(--blue);text-align:right">$55</span>
+      </div>
+      <!-- CIFR +423% -->
+      <div style="display:grid;grid-template-columns:56px 1fr 72px;gap:10px;align-items:center">
+        <span style="font-family:'Bebas Neue',sans-serif;font-size:1rem;color:var(--gold)">CIFR</span>
+        <div style="background:rgba(255,255,255,.05);border-radius:3px;height:28px;overflow:hidden"><div style="width:89.8%;height:100%;background:linear-gradient(90deg,var(--gold),#FF7340);border-radius:3px;display:flex;align-items:center;padding-left:10px;font-family:'Space Mono',monospace;font-size:.65rem;font-weight:700;color:rgba(0,0,0,.8)">+423% BULL</div></div>
+        <span style="font-family:'Space Mono',monospace;font-size:.75rem;color:var(--gold);text-align:right">$80</span>
+      </div>
+      <!-- APLD +362% -->
+      <div style="display:grid;grid-template-columns:56px 1fr 72px;gap:10px;align-items:center">
+        <span style="font-family:'Bebas Neue',sans-serif;font-size:1rem;color:var(--green)">APLD</span>
+        <div style="background:rgba(255,255,255,.05);border-radius:3px;height:28px;overflow:hidden"><div style="width:76.9%;height:100%;background:linear-gradient(90deg,var(--green),var(--teal));border-radius:3px;display:flex;align-items:center;padding-left:10px;font-family:'Space Mono',monospace;font-size:.65rem;font-weight:700;color:rgba(0,0,0,.8)">+362% BULL</div></div>
+        <span style="font-family:'Space Mono',monospace;font-size:.75rem;color:var(--green);text-align:right">$120</span>
+      </div>
+      <!-- CRWV +256% -->
+      <div style="display:grid;grid-template-columns:56px 1fr 72px;gap:10px;align-items:center">
+        <span style="font-family:'Bebas Neue',sans-serif;font-size:1rem;color:var(--teal)">CRWV</span>
+        <div style="background:rgba(255,255,255,.05);border-radius:3px;height:28px;overflow:hidden"><div style="width:54.3%;height:100%;background:linear-gradient(90deg,var(--teal),var(--teal2));border-radius:3px;display:flex;align-items:center;padding-left:10px;font-family:'Space Mono',monospace;font-size:.65rem;font-weight:700;color:rgba(0,0,0,.8)">+256% BULL</div></div>
+        <span style="font-family:'Space Mono',monospace;font-size:.75rem;color:var(--teal);text-align:right">$363</span>
+      </div>
+      <!-- NBIS +245% -->
+      <div style="display:grid;grid-template-columns:56px 1fr 72px;gap:10px;align-items:center">
+        <span style="font-family:'Bebas Neue',sans-serif;font-size:1rem;color:var(--purple)">NBIS</span>
+        <div style="background:rgba(255,255,255,.05);border-radius:3px;height:28px;overflow:hidden"><div style="width:52%;height:100%;background:linear-gradient(90deg,var(--purple),#CF9FFF);border-radius:3px;display:flex;align-items:center;padding-left:10px;font-family:'Space Mono',monospace;font-size:.65rem;font-weight:700;color:rgba(0,0,0,.8)">+245% BULL</div></div>
+        <span style="font-family:'Space Mono',monospace;font-size:.75rem;color:var(--purple);text-align:right">$500</span>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer">
+    <span>NEO CLOUD 2030 ANALYSIS</span>
+    <span>12 APR 2026 · NASDAQ · NOT INVESTMENT ADVICE</span>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════
+     PAGE 4 — POWER ROADMAP
+══════════════════════════════════════════════════ -->
+<div class="page" id="p4">
+  <span class="pg-num">PAGE 04 / 08</span>
+  <div class="page-inner">
+    <div class="page-badge">◈ NEO CLOUD 2030</div>
+    <div class="sec-lbl">SECTION 04</div>
+    <h2>POWER CAPACITY ROADMAP</h2>
+    <p style="color:var(--muted);font-size:.82rem;margin-bottom:1.5rem">กำลังไฟฟ้าคือ bottleneck หลัก — ใครมีไฟมากกว่า ขยายได้เร็วกว่า รายได้สูงกว่า</p>
+
+    <div class="power-grid">
+      <div class="pw-item">
+        <div class="pw-header">
+          <div class="pw-ticker" style="color:var(--teal)">CRWV — CoreWeave</div>
+          <div class="pw-target" style="color:var(--teal)">TARGET 2030: 5 GW</div>
+        </div>
+        <div class="pw-row"><span class="pw-lbl">ACTIVE NOW</span><div class="pw-track"><div class="pw-fill" style="width:17%;background:rgba(0,210,180,.4)"></div></div><span class="pw-val" style="color:var(--teal)">850 MW</span></div>
+        <div class="pw-row"><span class="pw-lbl">CONTRACTED</span><div class="pw-track"><div class="pw-fill" style="width:62%;background:rgba(0,210,180,.7)"></div></div><span class="pw-val" style="color:var(--teal)">3,100 MW</span></div>
+        <div class="pw-row"><span class="pw-lbl">TARGET 2030</span><div class="pw-track"><div class="pw-fill" style="width:100%;background:var(--teal)"></div></div><span class="pw-val" style="color:var(--teal)">5,000 MW</span></div>
+      </div>
+
+      <div class="pw-item">
+        <div class="pw-header">
+          <div class="pw-ticker" style="color:var(--purple)">NBIS — Nebius</div>
+          <div class="pw-target" style="color:var(--purple)">TARGET 2030: 2.5 GW+</div>
+        </div>
+        <div class="pw-row"><span class="pw-lbl">ACTIVE NOW</span><div class="pw-track"><div class="pw-fill" style="width:4%;background:rgba(191,143,255,.4)"></div></div><span class="pw-val" style="color:var(--purple)">~100 MW</span></div>
+        <div class="pw-row"><span class="pw-lbl">CONTRACTED</span><div class="pw-track"><div class="pw-fill" style="width:32%;background:rgba(191,143,255,.7)"></div></div><span class="pw-val" style="color:var(--purple)">800–1,000 MW</span></div>
+        <div class="pw-row"><span class="pw-lbl">TARGET 2030</span><div class="pw-track"><div class="pw-fill" style="width:50%;background:var(--purple)"></div></div><span class="pw-val" style="color:var(--purple)">2,500 MW</span></div>
+      </div>
+
+      <div class="pw-item">
+        <div class="pw-header">
+          <div class="pw-ticker" style="color:var(--green)">APLD — Applied Digital</div>
+          <div class="pw-target" style="color:var(--green)">TARGET 2030: 5 GW</div>
+        </div>
+        <div class="pw-row"><span class="pw-lbl">ACTIVE NOW</span><div class="pw-track"><div class="pw-fill" style="width:2%;background:rgba(61,255,160,.4)"></div></div><span class="pw-val" style="color:var(--green)">100 MW</span></div>
+        <div class="pw-row"><span class="pw-lbl">CONTRACTED</span><div class="pw-track"><div class="pw-fill" style="width:8%;background:rgba(61,255,160,.7)"></div></div><span class="pw-val" style="color:var(--green)">400 MW</span></div>
+        <div class="pw-row"><span class="pw-lbl">TARGET 2030</span><div class="pw-track"><div class="pw-fill" style="width:100%;background:var(--green)"></div></div><span class="pw-val" style="color:var(--green)">5,000 MW ★</span></div>
+      </div>
+
+      <div class="pw-item">
+        <div class="pw-header">
+          <div class="pw-ticker" style="color:var(--orange)">IREN — Iris Energy</div>
+          <div class="pw-target" style="color:var(--orange)">TARGET 2030: 2 GW+</div>
+        </div>
+        <div class="pw-row"><span class="pw-lbl">ACTIVE NOW</span><div class="pw-track"><div class="pw-fill" style="width:4%;background:rgba(255,115,64,.4)"></div></div><span class="pw-val" style="color:var(--orange)">~200 MW</span></div>
+        <div class="pw-row"><span class="pw-lbl">PIPELINE</span><div class="pw-track"><div class="pw-fill" style="width:10%;background:rgba(255,115,64,.7)"></div></div><span class="pw-val" style="color:var(--orange)">~500 MW</span></div>
+        <div class="pw-row"><span class="pw-lbl">TARGET 2030</span><div class="pw-track"><div class="pw-fill" style="width:40%;background:var(--orange)"></div></div><span class="pw-val" style="color:var(--orange)">2,000 MW</span></div>
+      </div>
+
+      <div class="pw-item">
+        <div class="pw-header">
+          <div class="pw-ticker" style="color:var(--gold)">CIFR — Cipher Digital</div>
+          <div class="pw-target" style="color:var(--gold)">PIPELINE: 3.2 GW</div>
+        </div>
+        <div class="pw-row"><span class="pw-lbl">ACTIVE NOW</span><div class="pw-track"><div class="pw-fill" style="width:2%;background:rgba(255,208,96,.4)"></div></div><span class="pw-val" style="color:var(--gold)">~100 MW</span></div>
+        <div class="pw-row"><span class="pw-lbl">CONTRACTED</span><div class="pw-track"><div class="pw-fill" style="width:12%;background:rgba(255,208,96,.7)"></div></div><span class="pw-val" style="color:var(--gold)">600 MW</span></div>
+        <div class="pw-row"><span class="pw-lbl">PIPELINE 2030</span><div class="pw-track"><div class="pw-fill" style="width:64%;background:var(--gold)"></div></div><span class="pw-val" style="color:var(--gold)">3,200 MW</span></div>
+      </div>
+
+      <div class="pw-item">
+        <div class="pw-header">
+          <div class="pw-ticker" style="color:var(--blue)">CLSK — CleanSpark</div>
+          <div class="pw-target" style="color:var(--muted)">TARGET 2030: 2 GW+</div>
+        </div>
+        <div class="pw-row"><span class="pw-lbl">TOTAL NOW</span><div class="pw-track"><div class="pw-fill" style="width:26%;background:rgba(77,168,255,.4)"></div></div><span class="pw-val" style="color:var(--blue)">1,300 MW*</span></div>
+        <div class="pw-row"><span class="pw-lbl">AI SITES</span><div class="pw-track"><div class="pw-fill" style="width:18%;background:rgba(77,168,255,.7)"></div></div><span class="pw-val" style="color:var(--blue)">890 MW</span></div>
+        <div class="pw-row"><span class="pw-lbl">TARGET 2030</span><div class="pw-track"><div class="pw-fill" style="width:40%;background:var(--blue)"></div></div><span class="pw-val" style="color:var(--blue)">2,000 MW</span></div>
+        <div style="font-size:.65rem;color:var(--muted);margin-top:.4rem">* ส่วนใหญ่ยังเป็น BTC mining</div>
+      </div>
+    </div>
+
+    <!-- Summary comparison -->
+    <div class="divider"></div>
+    <h3>Power Target 2030 — Comparison</h3>
+    <div style="display:grid;gap:8px;margin-top:1rem">
+      <div style="display:grid;grid-template-columns:140px 1fr 80px;gap:10px;align-items:center">
+        <span style="font-family:'Space Mono',monospace;font-size:.68rem;color:var(--teal)">CRWV / APLD</span>
+        <div style="background:rgba(255,255,255,.05);border-radius:3px;height:22px;overflow:hidden"><div style="width:100%;height:100%;background:linear-gradient(90deg,var(--teal),var(--green));border-radius:3px;display:flex;align-items:center;padding-left:8px;font-family:'Space Mono',monospace;font-size:.6rem;font-weight:700;color:rgba(0,0,0,.8)">5 GW Target 2030</div></div>
+        <span style="font-family:'Space Mono',monospace;font-size:.7rem;color:var(--teal);text-align:right">5,000 MW</span>
+      </div>
+      <div style="display:grid;grid-template-columns:140px 1fr 80px;gap:10px;align-items:center">
+        <span style="font-family:'Space Mono',monospace;font-size:.68rem;color:var(--gold)">CIFR</span>
+        <div style="background:rgba(255,255,255,.05);border-radius:3px;height:22px;overflow:hidden"><div style="width:64%;height:100%;background:var(--gold);border-radius:3px;display:flex;align-items:center;padding-left:8px;font-family:'Space Mono',monospace;font-size:.6rem;font-weight:700;color:rgba(0,0,0,.8)">3.2 GW Pipeline</div></div>
+        <span style="font-family:'Space Mono',monospace;font-size:.7rem;color:var(--gold);text-align:right">3,200 MW</span>
+      </div>
+      <div style="display:grid;grid-template-columns:140px 1fr 80px;gap:10px;align-items:center">
+        <span style="font-family:'Space Mono',monospace;font-size:.68rem;color:var(--purple)">NBIS</span>
+        <div style="background:rgba(255,255,255,.05);border-radius:3px;height:22px;overflow:hidden"><div style="width:50%;height:100%;background:var(--purple);border-radius:3px;display:flex;align-items:center;padding-left:8px;font-family:'Space Mono',monospace;font-size:.6rem;font-weight:700;color:rgba(0,0,0,.8)">2.5 GW Target</div></div>
+        <span style="font-family:'Space Mono',monospace;font-size:.7rem;color:var(--purple);text-align:right">2,500 MW</span>
+      </div>
+      <div style="display:grid;grid-template-columns:140px 1fr 80px;gap:10px;align-items:center">
+        <span style="font-family:'Space Mono',monospace;font-size:.68rem;color:var(--orange)">IREN / CLSK</span>
+        <div style="background:rgba(255,255,255,.05);border-radius:3px;height:22px;overflow:hidden"><div style="width:40%;height:100%;background:var(--orange);border-radius:3px;display:flex;align-items:center;padding-left:8px;font-family:'Space Mono',monospace;font-size:.6rem;font-weight:700;color:rgba(0,0,0,.8)">2 GW Target</div></div>
+        <span style="font-family:'Space Mono',monospace;font-size:.7rem;color:var(--orange);text-align:right">2,000 MW</span>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer">
+    <span>NEO CLOUD 2030 ANALYSIS</span>
+    <span>12 APR 2026 · NASDAQ · NOT INVESTMENT ADVICE</span>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════
+     PAGE 5 — DEEP DIVE A : CRWV · NBIS · APLD
+══════════════════════════════════════════════════ -->
+<div class="page" id="p5">
+  <span class="pg-num">PAGE 05 / 08</span>
+  <div class="page-inner">
+    <div class="page-badge">◈ NEO CLOUD 2030</div>
+    <div class="sec-lbl">SECTION 05 — PART A</div>
+    <h2>DEEP DIVE — CRWV · NBIS · APLD</h2>
+
+    <!-- CRWV -->
+    <div class="detail-card">
+      <div class="detail-head" style="background:linear-gradient(135deg,rgba(0,210,180,.12),rgba(0,210,180,.04))">
+        <div><div class="d-ticker" style="color:var(--teal)">CRWV</div><div class="d-name">CoreWeave, Inc. — Pure AI Cloud</div></div>
+        <div style="text-align:right"><div class="d-price">$102 → Target $121–$363</div><div class="d-upside up-ok" style="background:rgba(77,168,255,.12);color:var(--blue);border:1px solid rgba(77,168,255,.3)">12M +19%</div></div>
+      </div>
+      <div class="detail-body">
+        <div class="d-thesis">ผู้นำตลาด GPU cloud AI โดยเฉพาะ backlog $66.8B ใหญ่ที่สุดในกลุ่ม deal Meta $21B + Anthropic + NVIDIA strategic backing ถูกเรียกว่า "Amazon of AI" ในทศวรรษหน้า</div>
+        <div class="pros-cons">
+          <div class="pc-block pros">
+            <h4>▲ BULL CASE</h4>
+            <div class="pc-item"><span class="pc-icon">+</span>Backlog $66.8B — visibility หลายปีข้างหน้า</div>
+            <div class="pc-item"><span class="pc-icon">+</span>Revenue +168% YoY → คาด $12.7B ปี 2026</div>
+            <div class="pc-item"><span class="pc-icon">+</span>Meta $21B + Anthropic deal ล่าสุด</div>
+            <div class="pc-item"><span class="pc-icon">+</span>Adj. EBITDA margin 61% — world-class</div>
+          </div>
+          <div class="pc-block cons">
+            <h4>▼ BEAR CASE</h4>
+            <div class="pc-item"><span class="pc-icon">–</span>Debt/Equity 894% — หนี้อันตราย</div>
+            <div class="pc-item"><span class="pc-icon">–</span>FCF -$4.62B burn cash อย่างหนัก</div>
+            <div class="pc-item"><span class="pc-icon">–</span>CapEx 2026 คาด $30–35B</div>
+            <div class="pc-item"><span class="pc-icon">–</span>IPO ล่าสุด ประวัติสาธารณะสั้น</div>
+          </div>
+        </div>
+        <div class="d-scenarios">
+          <div class="sc-box sc-bear"><div class="sc-lbl">BEAR 2030</div><div class="sc-price">$80</div><div class="sc-pct">–22%</div></div>
+          <div class="sc-box sc-base"><div class="sc-lbl">BASE 2030</div><div class="sc-price">$230</div><div class="sc-pct">+125%</div></div>
+          <div class="sc-box sc-bull"><div class="sc-lbl">BULL 2030</div><div class="sc-price">$363</div><div class="sc-pct">+256%</div></div>
+        </div>
+        <div class="d-rev"><span>Rev 2025: <strong>$5.13B</strong></span><span>Rev 2026E: <strong>$12.7B</strong></span><span>Rev 2030E: <strong>~$50B</strong></span><span>Power 2030: <strong>5 GW</strong></span></div>
+      </div>
+    </div>
+
+    <!-- NBIS -->
+    <div class="detail-card">
+      <div class="detail-head" style="background:linear-gradient(135deg,rgba(191,143,255,.12),rgba(191,143,255,.04))">
+        <div><div class="d-ticker" style="color:var(--purple)">NBIS</div><div class="d-name">Nebius Group N.V. — AI Cloud (Europe)</div></div>
+        <div style="text-align:right"><div class="d-price">$145 → Target $163–$500</div><div class="d-upside up-low" style="background:rgba(90,122,150,.1);color:var(--muted);border:1px solid rgba(90,122,150,.2)">12M +12%</div></div>
+      </div>
+      <div class="detail-body">
+        <div class="d-thesis">อดีต Yandex ที่ pivot สู่ AI infra อย่างเต็มตัว +400% ในปีเดียว Meta $27B + Microsoft $17-19B = $46B committed NVIDIA invest $2B โดยตรง CapEx $16-20B ปี 2026</div>
+        <div class="pros-cons">
+          <div class="pc-block pros">
+            <h4>▲ BULL CASE</h4>
+            <div class="pc-item"><span class="pc-icon">+</span>Deal $46B Meta+MS — backlog แข็งแกร่ง</div>
+            <div class="pc-item"><span class="pc-icon">+</span>NVIDIA invest $2B — strategic endorsement</div>
+            <div class="pc-item"><span class="pc-icon">+</span>Rev Q4 +547% YoY ARR target $7-9B</div>
+            <div class="pc-item"><span class="pc-icon">+</span>DA Davidson + BWS เป้า $200</div>
+          </div>
+          <div class="pc-block cons">
+            <h4>▼ BEAR CASE</h4>
+            <div class="pc-item"><span class="pc-icon">–</span>ราคาที่ 52-week high — upside 12M จำกัด</div>
+            <div class="pc-item"><span class="pc-icon">–</span>Revenue ยังน้อยเทียบ mktcap</div>
+            <div class="pc-item"><span class="pc-icon">–</span>Geopolitical: origin จาก Yandex Russia</div>
+            <div class="pc-item"><span class="pc-icon">–</span>Execution risk scale ใหญ่เร็วเกินไป</div>
+          </div>
+        </div>
+        <div class="d-scenarios">
+          <div class="sc-box sc-bear"><div class="sc-lbl">BEAR 2030</div><div class="sc-price">$60</div><div class="sc-pct">–59%</div></div>
+          <div class="sc-box sc-base"><div class="sc-lbl">BASE 2030</div><div class="sc-price">$290</div><div class="sc-pct">+100%</div></div>
+          <div class="sc-box sc-bull"><div class="sc-lbl">BULL 2030</div><div class="sc-price">$500</div><div class="sc-pct">+245%</div></div>
+        </div>
+        <div class="d-rev"><span>Rev Q4 2025: <strong>$228M</strong></span><span>Rev 2026E: <strong>$3–3.4B</strong></span><span>ARR target: <strong>$7–9B</strong></span><span>CapEx 2026: <strong>$16–20B</strong></span></div>
+      </div>
+    </div>
+
+    <!-- APLD -->
+    <div class="detail-card">
+      <div class="detail-head" style="background:linear-gradient(135deg,rgba(61,255,160,.1),rgba(61,255,160,.03))">
+        <div><div class="d-ticker" style="color:var(--green)">APLD</div><div class="d-name">Applied Digital Corp. — HPC Data Center</div></div>
+        <div style="text-align:right"><div class="d-price">$26 → Target $37–$120</div><div class="d-upside up-ok" style="background:rgba(77,168,255,.12);color:var(--blue);border:1px solid rgba(77,168,255,.3)">12M +43%</div></div>
+      </div>
+      <div class="detail-body">
+        <div class="d-thesis">Pure-play AI data center ไม่มี BTC exposure เลย backlog $16B / mktcap $7.5B = ratio 2.1x สูงสุดกลุ่ม สัญญา 15 ปี CoreWeave $11B + Hyperscaler $5B ถือว่า undervalued ที่สุด</div>
+        <div class="pros-cons">
+          <div class="pc-block pros">
+            <h4>▲ BULL CASE</h4>
+            <div class="pc-item"><span class="pc-icon">+</span>Backlog/MktCap 2.1x — ถูกที่สุดในแง่ backlog</div>
+            <div class="pc-item"><span class="pc-icon">+</span>สัญญา 15 ปี — visibility ยาวที่สุด</div>
+            <div class="pc-item"><span class="pc-icon">+</span>ไม่มี BTC risk เลย — ปลอดภัยที่สุด</div>
+            <div class="pc-item"><span class="pc-icon">+</span>Target 5 GW 2030 Delta+Polaris Forge</div>
+          </div>
+          <div class="pc-block cons">
+            <h4>▼ BEAR CASE</h4>
+            <div class="pc-item"><span class="pc-icon">–</span>Revenue ยังน้อย $300M FY2026E</div>
+            <div class="pc-item"><span class="pc-icon">–</span>NVIDIA ลดสัดส่วนถือหุ้น</div>
+            <div class="pc-item"><span class="pc-icon">–</span>EBITDA ยังติดลบ</div>
+            <div class="pc-item"><span class="pc-icon">–</span>ก่อสร้างหลายแห่งพร้อมกัน</div>
+          </div>
+        </div>
+        <div class="d-scenarios">
+          <div class="sc-box sc-bear"><div class="sc-lbl">BEAR 2030</div><div class="sc-price">$18</div><div class="sc-pct">–31%</div></div>
+          <div class="sc-box sc-base"><div class="sc-lbl">BASE 2030</div><div class="sc-price">$75</div><div class="sc-pct">+188%</div></div>
+          <div class="sc-box sc-bull"><div class="sc-lbl">BULL 2030</div><div class="sc-price">$120</div><div class="sc-pct">+362%</div></div>
+        </div>
+        <div class="d-rev"><span>Rev FY2026E: <strong>~$297M</strong></span><span>Backlog: <strong>$16B/15yr</strong></span><span>Rev 2030E: <strong>~$3.5B</strong></span><span>Power 2030: <strong>5 GW target</strong></span></div>
+      </div>
+    </div>
+
+  </div>
+  <div class="page-footer">
+    <span>NEO CLOUD 2030 ANALYSIS</span>
+    <span>12 APR 2026 · NASDAQ · NOT INVESTMENT ADVICE</span>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════
+     PAGE 6 — DEEP DIVE B : IREN · CIFR · CLSK
+══════════════════════════════════════════════════ -->
+<div class="page" id="p6">
+  <span class="pg-num">PAGE 06 / 08</span>
+  <div class="page-inner">
+    <div class="page-badge">◈ NEO CLOUD 2030</div>
+    <div class="sec-lbl">SECTION 05 — PART B</div>
+    <h2>DEEP DIVE — IREN · CIFR · CLSK</h2>
+
+    <!-- IREN -->
+    <div class="detail-card">
+      <div class="detail-head" style="background:linear-gradient(135deg,rgba(255,115,64,.1),rgba(255,115,64,.03))">
+        <div><div class="d-ticker" style="color:var(--orange)">IREN</div><div class="d-name">Iris Energy Limited — BTC→AI Pivot</div></div>
+        <div style="text-align:right"><div class="d-price">$35 → Target $71–$200</div><div class="d-upside up-hot" style="background:rgba(61,255,160,.1);color:var(--green);border:1px solid rgba(61,255,160,.25)">12M +105%</div></div>
+      </div>
+      <div class="detail-body">
+        <div class="d-thesis">ถูกที่สุดในกลุ่มคุณภาพ upside 12M สูงสุด +105% Microsoft $9.7B 5yr EBITDA 85% GPU financing $3.6B &lt;6% ถูกที่สุดในกลุ่ม — competitive advantage ที่แท้จริง</div>
+        <div class="pros-cons">
+          <div class="pc-block pros">
+            <h4>▲ BULL CASE</h4>
+            <div class="pc-item"><span class="pc-icon">+</span>Microsoft $9.7B EBITDA margin 85%</div>
+            <div class="pc-item"><span class="pc-icon">+</span>GPU financing $3.6B &lt;6% ดอกเบี้ย</div>
+            <div class="pc-item"><span class="pc-icon">+</span>50,000 NVIDIA B300 GPUs สั่งแล้ว</div>
+            <div class="pc-item"><span class="pc-icon">+</span>เข้า MSCI USA Index — institutional buy</div>
+          </div>
+          <div class="pc-block cons">
+            <h4>▼ BEAR CASE</h4>
+            <div class="pc-item"><span class="pc-icon">–</span>ยัง run BTC parallel — transition risk</div>
+            <div class="pc-item"><span class="pc-icon">–</span>Down 55%+ จาก 52-week high $76.87</div>
+            <div class="pc-item"><span class="pc-icon">–</span>BTC price dependent รายได้หลัก</div>
+          </div>
+        </div>
+        <div class="d-scenarios">
+          <div class="sc-box sc-bear"><div class="sc-lbl">BEAR 2030</div><div class="sc-price">$25</div><div class="sc-pct">–29%</div></div>
+          <div class="sc-box sc-base"><div class="sc-lbl">BASE 2030</div><div class="sc-price">$120</div><div class="sc-pct">+243%</div></div>
+          <div class="sc-box sc-bull"><div class="sc-lbl">BULL 2030</div><div class="sc-price">$200</div><div class="sc-pct">+471%</div></div>
+        </div>
+        <div class="d-rev"><span>MS Contract: <strong>$9.7B 5yr</strong></span><span>ARR target: <strong>$3.4B</strong></span><span>Rev 2030E: <strong>~$6B</strong></span><span>GPU Finance: <strong>$3.6B &lt;6%</strong></span></div>
+      </div>
+    </div>
+
+    <!-- CIFR -->
+    <div class="detail-card">
+      <div class="detail-head" style="background:linear-gradient(135deg,rgba(255,208,96,.1),rgba(255,208,96,.03))">
+        <div><div class="d-ticker" style="color:var(--gold)">CIFR</div><div class="d-name">Cipher Digital Inc. — BTC→HPC Pivot</div></div>
+        <div style="text-align:right"><div class="d-price">$15.30 → Target $23–$80</div><div class="d-upside up-ok" style="background:rgba(77,168,255,.12);color:var(--blue);border:1px solid rgba(77,168,255,.3)">12M +53%</div></div>
+      </div>
+      <div class="detail-body">
+        <div class="d-thesis">เปลี่ยนชื่อ Cipher Mining→Digital Feb 2026 Fluidstack/Google 10yr + AWS 15yr ~$9.3B Colchis 1GW West Texas คือ key catalyst ปี 2028 NOI avg $669M/yr ราคา undervalued</div>
+        <div class="pros-cons">
+          <div class="pc-block pros">
+            <h4>▲ BULL CASE</h4>
+            <div class="pc-item"><span class="pc-icon">+</span>Backlog/MktCap 1.6x — ถูกอันดับ 2</div>
+            <div class="pc-item"><span class="pc-icon">+</span>Google + AWS 10–15yr contracts</div>
+            <div class="pc-item"><span class="pc-icon">+</span>NOI avg $669M/yr ตลอด 10 ปี</div>
+            <div class="pc-item"><span class="pc-icon">+</span>Colchis 1GW 2028 — massive catalyst</div>
+          </div>
+          <div class="pc-block cons">
+            <h4>▼ BEAR CASE</h4>
+            <div class="pc-item"><span class="pc-icon">–</span>ขาดทุน -$822M ปี 2025 (+1742%)</div>
+            <div class="pc-item"><span class="pc-icon">–</span>EPS Q4 miss -1,800% น่าเป็นห่วงมาก</div>
+            <div class="pc-item"><span class="pc-icon">–</span>Colchis รอถึง 2028 กว่าจะ revenue</div>
+          </div>
+        </div>
+        <div class="d-scenarios">
+          <div class="sc-box sc-bear"><div class="sc-lbl">BEAR 2030</div><div class="sc-price">$8</div><div class="sc-pct">–48%</div></div>
+          <div class="sc-box sc-base"><div class="sc-lbl">BASE 2030</div><div class="sc-price">$45</div><div class="sc-pct">+194%</div></div>
+          <div class="sc-box sc-bull"><div class="sc-lbl">BULL 2030</div><div class="sc-price">$80</div><div class="sc-pct">+423%</div></div>
+        </div>
+        <div class="d-rev"><span>Rev 2025: <strong>$224M +48%</strong></span><span>AI Contracts: <strong>~$9.3B</strong></span><span>Rev 2030E: <strong>~$4B</strong></span><span>Colchis: <strong>1 GW 2028</strong></span></div>
+      </div>
+    </div>
+
+    <!-- CLSK -->
+    <div class="detail-card">
+      <div class="detail-head" style="background:linear-gradient(135deg,rgba(77,168,255,.1),rgba(77,168,255,.03))">
+        <div><div class="d-ticker" style="color:var(--blue)">CLSK</div><div class="d-name">CleanSpark, Inc. — BTC Miner (AI Early Stage)</div></div>
+        <div style="text-align:right"><div class="d-price">$10 → Target $19–$55</div><div class="d-upside up-hot" style="background:rgba(61,255,160,.1);color:var(--green);border:1px solid rgba(61,255,160,.25)">12M +94%</div></div>
+      </div>
+      <div class="detail-body">
+        <div class="d-thesis">ถูกที่สุดในกลุ่ม P/E 10x (discount 63% เทียบ peer) Texas 447 acres + 890MW ใหม่ แต่ยังไม่มี AI hyperscaler contract เลย — high risk/reward ถ้า pivot สำเร็จ</div>
+        <div class="pros-cons">
+          <div class="pc-block pros">
+            <h4>▲ BULL CASE</h4>
+            <div class="pc-item"><span class="pc-icon">+</span>P/E 10x discount 63% — ถูกสุดในกลุ่ม</div>
+            <div class="pc-item"><span class="pc-icon">+</span>1.3 GW total power — asset ใหญ่มาก</div>
+            <div class="pc-item"><span class="pc-icon">+</span>Texas 447 acres 600MW potential</div>
+            <div class="pc-item"><span class="pc-icon">+</span>Revenue $766M +102% YoY</div>
+          </div>
+          <div class="pc-block cons">
+            <h4>▼ BEAR CASE</h4>
+            <div class="pc-item"><span class="pc-icon">–</span>ไม่มี AI contract เลย — ความเสี่ยงใหญ่</div>
+            <div class="pc-item"><span class="pc-icon">–</span>BTC price dependent เป็นหลัก</div>
+            <div class="pc-item"><span class="pc-icon">–</span>EPS Q4 miss -719%</div>
+          </div>
+        </div>
+        <div class="d-scenarios">
+          <div class="sc-box sc-bear"><div class="sc-lbl">BEAR 2030</div><div class="sc-price">$6</div><div class="sc-pct">–40%</div></div>
+          <div class="sc-box sc-base"><div class="sc-lbl">BASE 2030</div><div class="sc-price">$30</div><div class="sc-pct">+200%</div></div>
+          <div class="sc-box sc-bull"><div class="sc-lbl">BULL 2030</div><div class="sc-price">$55</div><div class="sc-pct">+450%</div></div>
+        </div>
+        <div class="d-rev"><span>Rev 2025: <strong>$766M +102%</strong></span><span>AI Contract: <strong>ยังไม่มี</strong></span><span>Rev 2030E: <strong>~$2B</strong></span><span>Power: <strong>1.3 GW</strong></span></div>
+      </div>
+    </div>
+
+  </div>
+  <div class="page-footer">
+    <span>NEO CLOUD 2030 ANALYSIS</span>
+    <span>12 APR 2026 · NASDAQ · NOT INVESTMENT ADVICE</span>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════
+     PAGE 7 — SCORECARD
+══════════════════════════════════════════════════ -->
+<div class="page" id="p7">
+  <span class="pg-num">PAGE 07 / 08</span>
+  <div class="page-inner">
+    <div class="page-badge">◈ NEO CLOUD 2030</div>
+    <div class="sec-lbl">SECTION 06</div>
+    <h2>SCORECARD — 5 มิติ คะแนนเต็ม 50</h2>
+    <p style="color:var(--muted);font-size:.82rem;margin-bottom:1.5rem">📦 Backlog · 📈 Growth · ⚙️ Execution · 💰 Valuation · 🛡️ Risk Management</p>
+
+    <div class="score-grid">
+
+      <div class="score-card">
+        <div class="sc-header">
+          <div><div class="sc-ticker" style="color:var(--green)">APLD</div><div style="font-size:.72rem;color:var(--muted)">Applied Digital</div></div>
+          <div class="sc-total"><div class="sc-num" style="color:var(--green)">37</div><div class="sc-denom">/50 pts</div></div>
+        </div>
+        <div class="dim-row"><div class="dim-top"><span class="dim-lbl">📦 Backlog</span><span class="dim-score" style="color:var(--green)">8/10</span></div><div class="dim-track"><div class="dim-fill" style="width:80%;background:var(--green)"></div></div></div>
+        <div class="dim-row"><div class="dim-top"><span class="dim-lbl">📈 Growth</span><span class="dim-score" style="color:var(--green)">8/10</span></div><div class="dim-track"><div class="dim-fill" style="width:80%;background:var(--green)"></div></div></div>
+        <div class="dim-row"><div class="dim-top"><span class="dim-lbl">⚙️ Execution</span><span class="dim-score">7/10</span></div><div class="dim-track"><div class="dim-fill" style="width:70%;background:var(--teal)"></div></div></div>
+        <div class="dim-row"><div class="dim-top"><span class="dim-lbl">💰 Valuation</span><span class="dim-score" style="color:var(--green)">7/10</span></div><div class="dim-track"><div class="dim-fill" style="width:70%;background:var(--green)"></div></div></div>
+        <div class="dim-row"><div class="dim-top"><span class="dim-lbl">🛡️ Risk Mgmt</span><span class="dim-score" style="color:var(--green)">7/10</span></div><div class="dim-track"><div class="dim-fill" style="width:70%;background:var(--green)"></div></div></div>
+        <div class="sc-verdict">Best risk/reward ระยะยาว — backlog $16B 15yr, ไม่มี BTC, valuation สมเหตุผล</div>
+      </div>
+
+      <div class="score-card">
+        <div class="sc-header">
+          <div><div class="sc-ticker" style="color:var(--teal)">CRWV</div><div style="font-size:.72rem;color:var(--muted)">CoreWeave</div></div>
+          <div class="sc-total"><div class="sc-num" style="color:var(--teal)">36</div><div class="sc-denom">/50 pts</div></div>
+        </div>
+        <div class="dim-row"><div class="dim-top"><span class="dim-lbl">📦 Backlog</span><span class="dim-score" style="color:var(--teal)">10/10</span></div><div class="dim-track"><div class="dim-fill" style="width:100%;background:var(--teal)"></div></div></div>
+        <div class="dim-row"><div class="dim-top"><span class="dim-lbl">📈 Growth</span><span class="dim-score" style="color:var(--teal)">10/10</span></div><div class="dim-track"><div class="dim-fill" style="width:100%;background:var(--teal)"></div></div></div>
+        <div class="dim-row"><div class="dim-top"><span class="dim-lbl">⚙️ Execution</span><span class="dim-score">7/10</span></div><div class="dim-track"><div class="dim-fill" style="width:70%;background:var(--teal)"></div></div></div>
+        <div class="dim-row"><div class="dim-top"><span class="dim-lbl">💰 Valuation</span><span class="dim-score" style="color:var(--orange)">5/10</span></div><div class="dim-track"><div class="dim-fill" style="width:50%;background:var(--orange)"></div></div></div>
+        <div class="dim-row"><div class="dim-top"><span class="dim-lbl">🛡️ Risk Mgmt</span><span class="dim-score" style="color:var(--red)">4/10</span></div><div class="dim-track"><div class="dim-fill" style="width:40%;background:var(--red)"></div></div></div>
+        <div class="sc-verdict">Backlog + Growth ดีที่สุด แต่แพงและหนี้สูงมาก เหมาะ long-term hold</div>
+      </div>
+
+      <div class="score-card">
+        <div class="sc-header">
+          <div><div class="sc-ticker" style="color:var(--orange)">IREN</div><div style="font-size:.72rem;color:var(--muted)">Iris Energy</div></div>
+          <div class="sc-total"><div class="sc-num" style="color:var(--orange)">35</div><div class="sc-denom">/50 pts</div></div>
+        </div>
+        <div class="dim-row"><div class="dim-top"><span class="dim-lbl">📦 Backlog</span><span class="dim-score">7/10</span></div><div class="dim-track"><div class="dim-fill" style="width:70%;background:var(--orange)"></div></div></div>
+        <div class="dim-row"><div class="dim-top"><span class="dim-lbl">📈 Growth</span><span class="dim-score">8/10</span></div><div class="dim-track"><div class="dim-fill" style="width:80%;background:var(--orange)"></div></div></div>
+        <div class="dim-row"><div class="dim-top"><span class="dim-lbl">⚙️ Execution</span><span class="dim-score">6/10</span></div><div class="dim-track"><div class="dim-fill" style="width:60%;background:var(--orange)"></div></div></div>
+        <div class="dim-row"><div class="dim-top"><span class="dim-lbl">💰 Valuation</span><span class="dim-score" style="color:var(--green)">8/10</span></div><div class="dim-track"><div class="dim-fill" style="width:80%;background:var(--green)"></div></div></div>
+        <div class="dim-row"><div class="dim-top"><span class="dim-lbl">🛡️ Risk Mgmt</span><span class="dim-score">6/10</span></div><div class="dim-track"><div class="dim-fill" style="width:60%;background:var(--orange)"></div></div></div>
+        <div class="sc-verdict">ถูกที่สุดในกลุ่มคุณภาพ upside 12M +105% GPU financing &lt;6% คือ moat</div>
+      </div>
+
+      <div class="score-card">
+        <div class="sc-header">
+          <div><div class="sc-ticker" style="color:var(--purple)">NBIS</div><div style="font-size:.72rem;color:var(--muted)">Nebius Group</div></div>
+          <div class="sc-total"><div class="sc-num" style="color:var(--purple)">34</div><div class="sc-denom">/50 pts</div></div>
+        </div>
+        <div class="dim-row"><div class="dim-top"><span class="dim-lbl">📦 Backlog</span><span class="dim-score" style="color:var(--purple)">9/10</span></div><div class="dim-track"><div class="dim-fill" style="width:90%;background:var(--purple)"></div></div></div>
+        <div class="dim-row"><div class="dim-top"><span class="dim-lbl">📈 Growth</span><span class="dim-score" style="color:var(--purple)">10/10</span></div><div class="dim-track"><div class="dim-fill" style="width:100%;background:var(--purple)"></div></div></div>
+        <div class="dim-row"><div class="dim-top"><span class="dim-lbl">⚙️ Execution</span><span class="dim-score">6/10</span></div><div class="dim-track"><div class="dim-fill" style="width:60%;background:var(--purple)"></div></div></div>
+        <div class="dim-row"><div class="dim-top"><span class="dim-lbl">💰 Valuation</span><span class="dim-score" style="color:var(--red)">4/10</span></div><div class="dim-track"><div class="dim-fill" style="width:40%;background:var(--red)"></div></div></div>
+        <div class="dim-row"><div class="dim-top"><span class="dim-lbl">🛡️ Risk Mgmt</span><span class="dim-score" style="color:var(--orange)">5/10</span></div><div class="dim-track"><div class="dim-fill" style="width:50%;background:var(--orange)"></div></div></div>
+        <div class="sc-verdict">เติบโตเร็วสุด deal ใหญ่สุด แต่ 52-week high upside 12M จำกัด รอ pullback</div>
+      </div>
+
+      <div class="score-card">
+        <div class="sc-header">
+          <div><div class="sc-ticker" style="color:var(--gold)">CIFR</div><div style="font-size:.72rem;color:var(--muted)">Cipher Digital</div></div>
+          <div class="sc-total"><div class="sc-num" style="color:var(--gold)">31</div><div class="sc-denom">/50 pts</div></div>
+        </div>
+        <div class="dim-row"><div class="dim-top"><span class="dim-lbl">📦 Backlog</span><span class="dim-score">7/10</span></div><div class="dim-track"><div class="dim-fill" style="width:70%;background:var(--gold)"></div></div></div>
+        <div class="dim-row"><div class="dim-top"><span class="dim-lbl">📈 Growth</span><span class="dim-score">7/10</span></div><div class="dim-track"><div class="dim-fill" style="width:70%;background:var(--gold)"></div></div></div>
+        <div class="dim-row"><div class="dim-top"><span class="dim-lbl">⚙️ Execution</span><span class="dim-score" style="color:var(--red)">5/10</span></div><div class="dim-track"><div class="dim-fill" style="width:50%;background:var(--red)"></div></div></div>
+        <div class="dim-row"><div class="dim-top"><span class="dim-lbl">💰 Valuation</span><span class="dim-score" style="color:var(--green)">8/10</span></div><div class="dim-track"><div class="dim-fill" style="width:80%;background:var(--green)"></div></div></div>
+        <div class="dim-row"><div class="dim-top"><span class="dim-lbl">🛡️ Risk Mgmt</span><span class="dim-score" style="color:var(--red)">4/10</span></div><div class="dim-track"><div class="dim-fill" style="width:40%;background:var(--red)"></div></div></div>
+        <div class="sc-verdict">ถูกมาก Colchis 2028 คือ key catalyst แต่ execution ยังไม่พิสูจน์ speculative</div>
+      </div>
+
+      <div class="score-card">
+        <div class="sc-header">
+          <div><div class="sc-ticker" style="color:var(--blue)">CLSK</div><div style="font-size:.72rem;color:var(--muted)">CleanSpark</div></div>
+          <div class="sc-total"><div class="sc-num" style="color:var(--blue)">27</div><div class="sc-denom">/50 pts</div></div>
+        </div>
+        <div class="dim-row"><div class="dim-top"><span class="dim-lbl">📦 Backlog</span><span class="dim-score" style="color:var(--red)">2/10</span></div><div class="dim-track"><div class="dim-fill" style="width:20%;background:var(--red)"></div></div></div>
+        <div class="dim-row"><div class="dim-top"><span class="dim-lbl">📈 Growth</span><span class="dim-score" style="color:var(--orange)">5/10</span></div><div class="dim-track"><div class="dim-fill" style="width:50%;background:var(--orange)"></div></div></div>
+        <div class="dim-row"><div class="dim-top"><span class="dim-lbl">⚙️ Execution</span><span class="dim-score">6/10</span></div><div class="dim-track"><div class="dim-fill" style="width:60%;background:var(--blue)"></div></div></div>
+        <div class="dim-row"><div class="dim-top"><span class="dim-lbl">💰 Valuation</span><span class="dim-score" style="color:var(--green)">9/10</span></div><div class="dim-track"><div class="dim-fill" style="width:90%;background:var(--green)"></div></div></div>
+        <div class="dim-row"><div class="dim-top"><span class="dim-lbl">🛡️ Risk Mgmt</span><span class="dim-score">5/10</span></div><div class="dim-track"><div class="dim-fill" style="width:50%;background:var(--blue)"></div></div></div>
+        <div class="sc-verdict">ถูกสุด valuation แต่ไม่มี AI contract เลย — option bet บน pivot ที่ยังไม่เกิด</div>
+      </div>
+
+    </div>
+
+    <!-- Score summary bar -->
+    <div class="divider"></div>
+    <h3>Overall Score Ranking</h3>
+    <div style="display:grid;gap:8px;margin-top:1rem">
+      <div style="display:grid;grid-template-columns:56px 1fr 64px;gap:10px;align-items:center">
+        <span style="font-family:'Bebas Neue',sans-serif;font-size:1rem;color:var(--green)">APLD</span>
+        <div style="background:rgba(255,255,255,.05);border-radius:3px;height:24px;overflow:hidden"><div style="width:74%;height:100%;background:var(--green);border-radius:3px;display:flex;align-items:center;padding-left:10px;font-family:'Space Mono',monospace;font-size:.62rem;font-weight:700;color:rgba(0,0,0,.8)">37 / 50</div></div>
+        <span style="font-family:'Space Mono',monospace;font-size:.72rem;color:var(--green);text-align:right">#1</span>
+      </div>
+      <div style="display:grid;grid-template-columns:56px 1fr 64px;gap:10px;align-items:center">
+        <span style="font-family:'Bebas Neue',sans-serif;font-size:1rem;color:var(--teal)">CRWV</span>
+        <div style="background:rgba(255,255,255,.05);border-radius:3px;height:24px;overflow:hidden"><div style="width:72%;height:100%;background:var(--teal);border-radius:3px;display:flex;align-items:center;padding-left:10px;font-family:'Space Mono',monospace;font-size:.62rem;font-weight:700;color:rgba(0,0,0,.8)">36 / 50</div></div>
+        <span style="font-family:'Space Mono',monospace;font-size:.72rem;color:var(--teal);text-align:right">#2</span>
+      </div>
+      <div style="display:grid;grid-template-columns:56px 1fr 64px;gap:10px;align-items:center">
+        <span style="font-family:'Bebas Neue',sans-serif;font-size:1rem;color:var(--orange)">IREN</span>
+        <div style="background:rgba(255,255,255,.05);border-radius:3px;height:24px;overflow:hidden"><div style="width:70%;height:100%;background:var(--orange);border-radius:3px;display:flex;align-items:center;padding-left:10px;font-family:'Space Mono',monospace;font-size:.62rem;font-weight:700;color:rgba(0,0,0,.8)">35 / 50</div></div>
+        <span style="font-family:'Space Mono',monospace;font-size:.72rem;color:var(--orange);text-align:right">#3</span>
+      </div>
+      <div style="display:grid;grid-template-columns:56px 1fr 64px;gap:10px;align-items:center">
+        <span style="font-family:'Bebas Neue',sans-serif;font-size:1rem;color:var(--purple)">NBIS</span>
+        <div style="background:rgba(255,255,255,.05);border-radius:3px;height:24px;overflow:hidden"><div style="width:68%;height:100%;background:var(--purple);border-radius:3px;display:flex;align-items:center;padding-left:10px;font-family:'Space Mono',monospace;font-size:.62rem;font-weight:700;color:rgba(0,0,0,.8)">34 / 50</div></div>
+        <span style="font-family:'Space Mono',monospace;font-size:.72rem;color:var(--purple);text-align:right">#4</span>
+      </div>
+      <div style="display:grid;grid-template-columns:56px 1fr 64px;gap:10px;align-items:center">
+        <span style="font-family:'Bebas Neue',sans-serif;font-size:1rem;color:var(--gold)">CIFR</span>
+        <div style="background:rgba(255,255,255,.05);border-radius:3px;height:24px;overflow:hidden"><div style="width:62%;height:100%;background:var(--gold);border-radius:3px;display:flex;align-items:center;padding-left:10px;font-family:'Space Mono',monospace;font-size:.62rem;font-weight:700;color:rgba(0,0,0,.8)">31 / 50</div></div>
+        <span style="font-family:'Space Mono',monospace;font-size:.72rem;color:var(--gold);text-align:right">#5</span>
+      </div>
+      <div style="display:grid;grid-template-columns:56px 1fr 64px;gap:10px;align-items:center">
+        <span style="font-family:'Bebas Neue',sans-serif;font-size:1rem;color:var(--blue)">CLSK</span>
+        <div style="background:rgba(255,255,255,.05);border-radius:3px;height:24px;overflow:hidden"><div style="width:54%;height:100%;background:var(--blue);border-radius:3px;display:flex;align-items:center;padding-left:10px;font-family:'Space Mono',monospace;font-size:.62rem;font-weight:700;color:rgba(0,0,0,.8)">27 / 50</div></div>
+        <span style="font-family:'Space Mono',monospace;font-size:.72rem;color:var(--blue);text-align:right">#6</span>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer">
+    <span>NEO CLOUD 2030 ANALYSIS</span>
+    <span>12 APR 2026 · NASDAQ · NOT INVESTMENT ADVICE</span>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════
+     PAGE 8 — TIMELINE 2026–2030
+══════════════════════════════════════════════════ -->
+<div class="page" id="p8">
+  <span class="pg-num">PAGE 08 / 08</span>
+  <div class="page-inner">
+    <div class="page-badge">◈ NEO CLOUD 2030</div>
+    <div class="sec-lbl">SECTION 07</div>
+    <h2>CATALYST TIMELINE — 2026 TO 2030</h2>
+    <p style="color:var(--muted);font-size:.82rem;margin-bottom:1.5rem">เหตุการณ์สำคัญและ catalyst หลักที่จะขับเคลื่อนราคาหุ้นในแต่ละช่วงเวลา</p>
+
+    <div class="tl-wrap">
+      <!-- Header row -->
+      <div class="tl-years">
+        <div style="border-bottom:2px solid var(--border)"></div>
+        <div class="tl-yr">2026</div>
+        <div class="tl-yr">2027</div>
+        <div class="tl-yr">2028</div>
+        <div class="tl-yr">2029–30</div>
+      </div>
+
+      <!-- CRWV -->
+      <div class="tl-row">
+        <div class="tl-tk" style="color:var(--teal)">CRWV</div>
+        <div class="tl-cell hi">Backlog $66.8B · 3.1GW contracted · Meta $21B + Anthropic · CapEx $30-35B</div>
+        <div class="tl-cell">Revenue ~$12-15B · 5GW planning · EBITDA positive</div>
+        <div class="tl-cell">Revenue $25-30B · FCF positive · 4GW active</div>
+        <div class="tl-cell hi">5 GW "AI Factory" · Revenue ~$50B · "Amazon of AI"</div>
+      </div>
+
+      <!-- NBIS -->
+      <div class="tl-row">
+        <div class="tl-tk" style="color:var(--purple)">NBIS</div>
+        <div class="tl-cell hi">ARR target $7-9B · CapEx $16-20B · 800MW-1GW · Meta+MS ramp</div>
+        <div class="tl-cell">Revenue $5B+ · 800MW+ active · Inference scale-up</div>
+        <div class="tl-cell">2GW active · Revenue $10B+ · Global scale</div>
+        <div class="tl-cell">2.5GW+ · Revenue ~$25B · Global AI infra leader</div>
+      </div>
+
+      <!-- APLD -->
+      <div class="tl-row">
+        <div class="tl-tk" style="color:var(--green)">APLD</div>
+        <div class="tl-cell hi">PF1+PF2 online · 400MW contracted · $16B backlog locked · Break-even EPS</div>
+        <div class="tl-cell">PF2 full capacity · 2nd hyperscaler · Delta Forge start</div>
+        <div class="tl-cell">2GW+ · Delta Forge expansion · Revenue $1B+</div>
+        <div class="tl-cell">5 GW target · Revenue ~$3.5B · 15yr leases paying</div>
+      </div>
+
+      <!-- IREN -->
+      <div class="tl-row">
+        <div class="tl-tk" style="color:var(--orange)">IREN</div>
+        <div class="tl-cell hi">50k B300 GPUs · ARR $3.4B target · MSCI US Index · MS deal ramp</div>
+        <div class="tl-cell">GPU fleet 140k+ · MS contract full ramp · Transition complete</div>
+        <div class="tl-cell">Multi-GW · AI pure-play transform · Revenue $3B+</div>
+        <div class="tl-cell">2GW+ · Revenue ~$6B · Pure AI cloud</div>
+      </div>
+
+      <!-- CIFR -->
+      <div class="tl-row">
+        <div class="tl-tk" style="color:var(--gold)">CIFR</div>
+        <div class="tl-cell">Barber Lake + Black Pearl · 600MW online · AWS deal ramp begins</div>
+        <div class="tl-cell">Colchis 1GW prep · AWS full ramp · BTC &lt;20% revenue</div>
+        <div class="tl-cell hi" style="border-left-color:rgba(255,208,96,.4);background:rgba(255,208,96,.05)">Colchis 1GW West Texas energize · AI revenue 90%+ · KEY CATALYST ⚡</div>
+        <div class="tl-cell">3.2GW pipeline · Revenue ~$4B · BTC &lt;5%</div>
+      </div>
+
+      <!-- CLSK -->
+      <div class="tl-row">
+        <div class="tl-tk" style="color:var(--blue)">CLSK</div>
+        <div class="tl-cell">890MW TX + 1.3GW total · AI land acquired · ยังไม่มี contract</div>
+        <div class="tl-cell">AI contract 1st? (คาดการณ์) · Texas build start</div>
+        <div class="tl-cell">600MW AI campus · First AI revenue (ถ้า pivot สำเร็จ)</div>
+        <div class="tl-cell">2GW+ · Revenue ~$2B · AI+BTC dual</div>
+      </div>
+    </div>
+
+    <div class="warning-box" style="margin-top:1.75rem">
+      <strong>⚠️ คำเตือนสำคัญ:</strong> รายงานฉบับนี้จัดทำขึ้นเพื่อการศึกษาและข้อมูลเท่านั้น ไม่ถือเป็นคำแนะนำการลงทุนในทุกกรณี ราคาเป้าหมาย scenario analysis และการคาดการณ์ทั้งหมดเป็นเพียงการประมาณการที่อาจผิดพลาดได้อย่างมีนัยสำคัญ การลงทุนในหุ้นกลุ่ม Neo Cloud มีความเสี่ยงสูงมาก (Beta 2–3×) ราคาผันผวนรุนแรง นักลงทุนควรศึกษาข้อมูลเพิ่มเติมด้วยตนเองและปรึกษาผู้เชี่ยวชาญด้านการเงินที่ได้รับใบอนุญาตก่อนตัดสินใจลงทุนทุกครั้ง
+    </div>
+  </div>
+  <div class="page-footer">
+    <span>NEO CLOUD 2030 ANALYSIS · COMPILED 12 APR 2026</span>
+    <span>DATA: NASDAQ · SEC FILINGS · ANALYST REPORTS · NOT INVESTMENT ADVICE</span>
+  </div>
+</div>
+
+</body>
+</html>
